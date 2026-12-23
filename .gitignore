@@ -1,0 +1,47 @@
+# Environment files and local secrets (never commit real credentials)
+.env
+.env.*
+!.env.example
+.demo-seed.env
+
+# Python / virtual environments
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# Django runtime and build artifacts
+staticfiles/
+backend/staticfiles/
+*.log
+
+# Local databases and backups (never commit data)
+*.sqlite
+*.sqlite3
+*.sqlite3-journal
+*.sqlite3-wal
+*.sqlite3-shm
+migration-backups/
+backend/migration_backups/
+backup.sql
+postgres-after-import.sql
+
+# Node / frontend build artifacts
+node_modules/
+frontend/node_modules/
+dist/
+frontend/dist/
+*.tsbuildinfo
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Editors and OS files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
